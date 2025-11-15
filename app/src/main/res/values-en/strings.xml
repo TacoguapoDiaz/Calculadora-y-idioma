@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Consejo de porpinas</string>
+    <string name="calculate_tip">Calcular Propina</string>
+    <string name="bill_amount">Cuenta Total</string>
+    <string name="tip_amount">Monto de Propina: %s</string>
+</resources>
